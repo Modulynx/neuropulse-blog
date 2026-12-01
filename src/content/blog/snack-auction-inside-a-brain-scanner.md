@@ -9,11 +9,18 @@ tags: ["snack cravings", "reward system", "brain and food", "fat and carbs", "ea
 niche: "Brain-Health"
 videoUrl: ""
 draft: false
+study:
+  title: "Supra-Additive Effects of Combining Fat and Carbohydrate on Food Reward"
+  authors: "DiFeliceantonio AG, Coppin G, Rigoux L, Edwin Thanarajah S, Dagher A, Tittgemeyer M, Small DM"
+  journal: "Cell Metabolism"
+  year: 2018
+  sample: "Adult volunteers in an fMRI brain scanner, bidding on familiar snack foods"
+  url: "https://doi.org/10.1016/j.cmet.2018.05.018"
 heroImage: "/images/blog/hero-snack-auction-inside-a-brain-scanner.jpg"
 heroAlt: "Our animated character in the opening scene of the video for this article."
 heroCaption: "Our animated character in the opening scene of the video for this article."
 ---
-Picture lying still inside a brain scanner, holding a small button box. A snack appears on a screen, and you have to decide how much you'd pay for it.
+Picture lying still inside a brain scanner. A snack appears on a screen, and you have to decide how much you'd pay for it.
 
 That's a snack auction inside a brain scanner. It sounds odd, but it's how researchers tried to measure how much we want a food, not just how much we say we like it.
 
@@ -25,7 +32,7 @@ It's easy to blame willpower. But research suggests something else may be going 
 
 ## What happens in your brain when you want a snack?
 
-Your brain has reward areas. They're thought to help decide how much a food is worth to you and how hard you'll work to get it.
+Your brain has reward areas. They're thought to help decide how much a food is worth to you.
 
 Think of it as an auction running in the background. Every snack gets a bid before you've had a single bite. The bid isn't the same as how much you enjoy the food. It's closer to how badly you want it right now.
 
@@ -38,13 +45,15 @@ That's why you can like two snacks equally and still feel pulled toward one.
 
 ## What did the snack auction inside a brain scanner find?
 
-In a 2018 study by DiFeliceantonio and colleagues, published in Cell Metabolism, volunteers bid on snacks while their brains were scanned. The snacks had the same calories. Some got those calories from fat only, some from carbohydrate only, and some from both.
+In a 2018 study by DiFeliceantonio and colleagues, published in Cell Metabolism, volunteers took part in an auction task, bidding on foods while their brains were scanned with fMRI. Some foods were mostly fat, some mostly carbohydrate, and some combined both.
 
-The snacks that combined fat and carbohydrate got the highest bids. Yet people liked all the snacks about the same. A reward area of the brain also responded more to the fat-plus-carb combination.
+People bid more for the fat-plus-carbohydrate foods than for the fat-only or carb-only foods, even though the foods were equally familiar, equally liked and had the same calories. The higher bids went along with more activity in reward areas of the brain.
 
-So the pull wasn't just about taste or calories. The mix itself seemed to matter.
+So the pull wasn't just about liking or calories. The mix itself seemed to matter.
 
-There are limits here. This was a lab task with bids on snacks, not a day of real life with a drive-thru and a stressful deadline. We can't say exactly how your brain handles your favorite doughnut. But chips, fries and doughnuts all mix fat and carbs, so the pattern may fit them too.
+## What this study can't tell us
+
+This was a lab auction, not a day of real life with a drive-thru and a stressful deadline. It measured bids and brain activity, not what people went on to eat. It can't tell us exactly how your brain handles your favorite doughnut. Chips, fries and doughnuts all mix fat and carbs, so the pattern may fit them too, but the study didn't test those foods in everyday life.
 
 ## What can you try today?
 
@@ -73,13 +82,13 @@ So, which one tempts you most: chips, fries or doughnuts? Next time a snack call
 
 ## FAQ
 
-### Why do fat and carbs together taste so good?
+### Why are fat and carbs together so tempting?
 
-We can't fully say why, but research suggests the combination may matter to the brain's reward areas. In the 2018 study by DiFeliceantonio and colleagues in Cell Metabolism, people bid more for snacks with both fat and carbohydrate, even when they liked other snacks equally and the calories were the same.
+We can't fully say why, but research suggests the combination may matter to the brain's reward areas. In the 2018 study by DiFeliceantonio and colleagues in Cell Metabolism, people bid more for snacks with both fat and carbohydrate, even when the other snacks were equally familiar, equally liked and had the same calories.
 
 ### Do people really pay more for snacks with fat and carbs?
 
-In that study's snack auction, they did bid more. The volunteers bid on snacks in a brain scanner, and the fat-plus-carb snacks won the highest bids. It was a lab task, so it may not match exactly what you'd pay or do in everyday life.
+In that study's snack auction, they did bid more. The volunteers bid on foods in a brain scanner, and the fat-plus-carb foods got higher bids than the fat-only or carb-only ones. It was a lab task, so it may not match exactly what you'd pay or do in everyday life.
 
 ### Does this mean chips and doughnuts are addictive?
 
